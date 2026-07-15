@@ -29,16 +29,27 @@
             color: #4ecdc4;
             border-bottom: 2px dashed #4ecdc4;
             padding-bottom: 5px;
-            margin-top: 30px;
+            margin-top: 10px;
         }
-        h3 { color: #ff9f1c; margin-bottom: 5px; }
+        h3 { color: #ff9f1c; margin-bottom: 10px; margin-top: 25px; }
         
+        /* สไตล์สำหรับรูปภาพแต่ละฤดู */
+        .season-img {
+            width: 100%;
+            max-width: 500px; /* จำกัดความกว้างไม่ให้ล้นจอคอม */
+            height: auto;
+            display: block;
+            margin: 0 auto 15px auto; /* จัดกึ่งกลางและเว้นระยะด้านล่าง */
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
         /* สไตล์กล่องบทกลอน */
         .poem-box {
             background-color: #fff9e6;
             padding: 15px;
             border-radius: 10px;
-            margin: 10px 0;
+            margin: 10px 0 20px 0;
             border-left: 5px solid #ffd166;
         }
         
@@ -82,14 +93,6 @@
             background-color: #ff6b6b; color: white; border: none; padding: 10px 20px;
             margin-top: 15px; border-radius: 8px; cursor: pointer; font-size: 16px; display: none;
         }
-        
-        /* ที่ใส่รูปภาพเวกเตอร์ */
-        .image-placeholder {
-            width: 100%; height: 150px; background-color: #ffe0e0;
-            border: 2px dashed #ffb3b3; border-radius: 10px; display: flex;
-            align-items: center; justify-content: center; color: #ff6b6b;
-            margin: 15px 0; font-weight: bold;
-        }
     </style>
 </head>
 <body>
@@ -97,31 +100,31 @@
     <div class="container">
         <h1>บทที่ 1: มหัศจรรย์สี่ฤดู (四季) 🌸☀️🍁❄️</h1>
         
-        <div class="image-placeholder">
-            [ นำภาพเวกเตอร์ 4 ฤดูของคุณมาใส่ตรงนี้ ]
-        </div>
-
         <h2>📖 เรียนบทกลอน (学课文)</h2>
         
         <h3>🌸 ฤดูใบไม้ผลิ</h3>
+        <img src="spring.png" alt="ฤดูใบไม้ผลิ" class="season-img">
         <div class="poem-box">
             <p><strong>ภาษาจีน:</strong> 草芽尖尖，他对小鸟说：“我是春天。”</p>
             <p><strong>ความหมาย:</strong> ยอดหญ้าแหลม ๆ บอกกับนกน้อยว่า "ฉันคือฤดูใบไม้ผลิ"</p>
         </div>
 
         <h3>☀️ ฤดูร้อน</h3>
+        <img src="summer.png" alt="ฤดูร้อน" class="season-img">
         <div class="poem-box">
             <p><strong>ภาษาจีน:</strong> 荷叶圆圆，他对青蛙说：“我是夏天。”</p>
             <p><strong>ความหมาย:</strong> ใบบัวกลม ๆ บอกกับกบว่า "ฉันคือฤดูร้อน"</p>
         </div>
 
         <h3>🍁 ฤดูใบไม้ร่วง</h3>
+        <img src="autumn.png" alt="ฤดูใบไม้ร่วง" class="season-img">
         <div class="poem-box">
             <p><strong>ภาษาจีน:</strong> 谷穗弯弯，他鞠着躬说：“我是秋天。”</p>
             <p><strong>ความหมาย:</strong> รวงข้าวโค้ง ๆ โค้งคำนับแล้วพูดว่า "ฉันคือฤดูใบไม้ร่วง"</p>
         </div>
 
         <h3>❄️ ฤดูหนาว</h3>
+        <img src="winter.png" alt="ฤดูหนาว" class="season-img">
         <div class="poem-box">
             <p><strong>ภาษาจีน:</strong> 雪人大肚子一挺，他顽皮地说：“我就是冬天。”</p>
             <p><strong>ความหมาย:</strong> สโนว์แมนยืดพุงใหญ่ ๆ แล้วพูดอย่างซุกซนว่า "ฉันนี่แหละคือฤดูหนาว"</p>
@@ -154,7 +157,7 @@
         </div>
     </div>
 
-    <!-- ส่วนของแบบทดสอบ (โค้ดเดิม) -->
+    <!-- ส่วนของแบบทดสอบ -->
     <div class="container quiz-box">
         <h2>📝 มินิแบบทดสอบ บทที่ 1 (สุ่มคำถาม 45 ข้อ)</h2>
         <h3 id="question-text">กำลังโหลดคำถาม...</h3>
@@ -220,13 +223,35 @@
             document.getElementById("next-btn").style.display = "none";
             document.getElementById("result").innerHTML = "";
             
-            const randomIndex = Math.floor(Math.random() * quizQuestions.length);
-            currentQuestion = quizQuestions[randomIndex];
+            // 1. ดึงข้อมูลคำถามที่เคยตอบไปแล้วจาก localStorage (ถ้ายังไม่มีให้สร้างเป็น Array ว่างๆ)
+            let askedQuestions = JSON.parse(localStorage.getItem('askedQuestions_P4_Ch1')) || [];
 
+            // 2. ตรวจสอบว่าถ้าทำข้อสอบครบ 45 ข้อแล้ว ให้รีเซ็ตความจำใหม่
+            if (askedQuestions.length >= quizQuestions.length) {
+                alert("🎉 ยินดีด้วย! ทำข้อสอบครบทุกข้อแล้ว ระบบจะเริ่มสุ่มคำถามชุดใหม่ให้ครับ");
+                askedQuestions = []; 
+                localStorage.removeItem('askedQuestions_P4_Ch1'); // ล้างความจำเก่า
+            }
+
+            // 3. กรอง (Filter) เอาเฉพาะข้อที่ "ยังไม่เคยถาม" มาสุ่ม
+            const availableQuestions = quizQuestions.filter((q, index) => !askedQuestions.includes(index));
+            
+            // 4. สุ่มคำถามจากข้อที่เหลืออยู่
+            const randomIndex = Math.floor(Math.random() * availableQuestions.length);
+            currentQuestion = availableQuestions[randomIndex];
+
+            // 5. หาว่าข้อที่สุ่มได้นี้คือ Index ที่เท่าไหร่ในคลังข้อสอบหลัก แล้วบันทึกลงสมุดความจำ (localStorage)
+            const originalIndex = quizQuestions.indexOf(currentQuestion);
+            askedQuestions.push(originalIndex);
+            localStorage.setItem('askedQuestions_P4_Ch1', JSON.stringify(askedQuestions));
+
+            // 6. แสดงผลคำถามและปุ่มตอบ
             document.getElementById("question-text").innerText = currentQuestion.question;
-
             const optionsContainer = document.getElementById("options-container");
             optionsContainer.innerHTML = ""; 
+
+            // แสดงข้อความบอกความคืบหน้า (เช่น ข้อที่ 1/45) ไว้บนปุ่มนิดนึง
+            document.getElementById("question-text").innerText = `(ข้อที่ ${askedQuestions.length}/${quizQuestions.length}) ` + currentQuestion.question;
 
             currentQuestion.options.forEach(option => {
                 const btn = document.createElement("button");
@@ -256,6 +281,7 @@
             document.getElementById("next-btn").style.display = "inline-block";
         }
 
+        // โหลดคำถามแรกเมื่อเปิดหน้าเว็บ
         window.onload = loadRandomQuestion;
     </script>
 
