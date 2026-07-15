@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สนุกกับภาษาจีน ป.4 - บทที่ 1</title>
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: #f0f8ff;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .container {
+            background-color: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            max-width: 700px;
+            width: 100%;
+            padding: 30px;
+            margin-bottom: 20px;
+        }
+        h1 { color: #ff6b6b; text-align: center; }
+        h2 {
+            color: #4ecdc4;
+            border-bottom: 2px dashed #4ecdc4;
+            padding-bottom: 5px;
+            margin-top: 10px;
+        }
+        h3 { color: #ff9f1c; margin-bottom: 10px; margin-top: 25px; }
+        
+        /* สไตล์สำหรับรูปภาพแต่ละฤดู */
+        .season-img {
+            width: 100%;
+            max-width: 500px; 
+            height: auto;
+            display: block;
+            margin: 0 auto 15px auto; 
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* สไตล์กล่องบทกลอน */
+        .poem-box {
+            background-color: #fff9e6;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 10px 0 20px 0;
+            border-left: 5px solid #ffd166;
+        }
+        .poem-box p { margin: 8px 0; }
+        
+        /* สไตล์ตารางคำศัพท์ */
+        .vocab-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 10px;
+            margin-top: 15px;
+        }
+        .vocab-item {
+            background-color: #e8f4f8;
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid #bde0fe;
+        }
+        .vocab-cn { font-size: 20px; font-weight: bold; color: #023e8a; }
+        .vocab-py { font-size: 14px; color: #ff9f1c; font-style: italic; margin-bottom: 3px; }
+        .vocab-th { font-size: 14px; color: #555; }
+
+        /* สไตล์กล่องประโยค */
+        .sentence-box {
+            background-color: #e2ece9;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 10px 0;
+            border-left: 5px solid #84a98c;
+        }
+        .sentence-box p { margin: 5px 0; }
+        .py-text { color: #666; font-style: italic; font-size: 15px; }
+
+        /* สไตล์แบบทดสอบ */
+        .quiz-box { background-color: #e9ecef; padding: 20px; border-radius: 10px; text-align: center; }
+        .option-btn {
+            background-color: #4ecdc4; color: white; border: none; padding: 10px 20px;
+            margin: 5px; border-radius: 8px; cursor: pointer; font-size: 16px;
+            transition: 0.3s; display: block; width: 100%; text-align: left;
+        }
+        .option-btn:hover { background-color: #45b7aa; }
+        .option-btn:disabled { background-color: #cccccc; cursor: not-allowed; }
+        #result { font-weight: bold; margin-top: 15px; font-size: 18px; }
+        #next-btn {
+            background-color: #ff6b6b; color: white; border: none; padding: 10px 20px;
+            margin-top: 15px; border-radius: 8px; cursor: pointer; font-size: 16px; display: none;
+        }
+    </style>
+</head>
+<body>
+<a href="index.html" style="display: inline-block; background: #4ecdc4; color: white; padding: 10px 15px; text-decoration: none; border-radius: 8px; margin-bottom: 15px; font-weight: bold;">⬅️ กลับหน้าสารบัญ</a>
+    <div class="container">
+        <h1>บทที่ 1: มหัศจรรย์สี่ฤดู (四季) 🌸☀️🍁❄️</h1>
+        
+        <!-- ภาพอินโฟกราฟิก (Hero Section) -->
+        <img src="info_c1.png" alt="อินโฟกราฟิกสี่ฤดู" style="width: 100%; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+
+        <h2>📖 เรียนบทกลอน (学课文)</h2>
+        
+        <h3>🌸 ฤดูใบไม้ผลิ</h3>
+        <img src="spring.png" alt="ฤดูใบไม้ผลิ" class="season-img">
+        <div class="poem-box">
+            <p><strong>ภาษาจีน:</strong> 草芽尖尖，他对小鸟说：“我是春天。”</p>
+            <p><strong>พินอิน:</strong> Cǎo yá jiān jiān, tā duì xiǎo niǎo shuō: "Wǒ shì chūntiān."</p>
+            <p><strong>คำอ่าน:</strong> เฉ่า หยา เจียน เจียน, ทา ตุ้ย เสี่ยว เหนี่ยว ชัว: "อั่ว ซื่อ ชุน เทียน"</p>
+            <p><strong>ความหมาย:</strong> ยอดหญ้าแหลม ๆ บอกกับนกน้อยว่า "ฉันคือฤดูใบไม้ผลิ"</p>
+        </div>
+
+        <h3>☀️ ฤดูร้อน</h3>
+        <img src="summer.png" alt="ฤดูร้อน" class="season-img">
+        <div class="poem-box">
+            <p><strong>ภาษาจีน:</strong> 荷叶圆圆，他对青蛙说：“我是夏天。”</p>
+            <p><strong>พินอิน:</strong> Hé yè yuán yuán, tā duì qīngwā shuō: "Wǒ shì xiàtiān."</p>
+            <p><strong>คำอ่าน:</strong> เหอ เยี่ย หยวน หยวน, ทา ตุ้ย ชิง วา ชัว: "อั่ว ซื่อ เซี่ย เทียน"</p>
+            <p><strong>ความหมาย:</strong> ใบบัวกลม ๆ บอกกับกบว่า "ฉันคือฤดูร้อน"</p>
+        </div>
+
+        <h3>🍁 ฤดูใบไม้ร่วง</h3>
+        <img src="autumn.png" alt="ฤดูใบไม้ร่วง" class="season-img">
+        <div class="poem-box">
+            <p><strong>ภาษาจีน:</strong> 谷穗弯弯，他鞠着躬说：“我是秋天。”</p>
+            <p><strong>พินอิน:</strong> Gǔsuì wān wān, tā jū zhe gōng shuō: "Wǒ shì qiūtiān."</p>
+            <p><strong>คำอ่าน:</strong> กู่ สุ่ย วาน วาน, ทา จวี เจอ กง ชัว: "อั่ว ซื่อ ชิว เทียน"</p>
+            <p><strong>ความหมาย:</strong> รวงข้าวโค้ง ๆ โค้งคำนับแล้วพูดว่า "ฉันคือฤดูใบไม้ร่วง"</p>
+        </div>
+
+        <h3>❄️ ฤดูหนาว</h3>
+        <img src="winter.png" alt="ฤดูหนาว" class="season-img">
+        <div class="poem-box">
+            <p><strong>ภาษาจีน:</strong> 雪人大肚子一挺，他顽皮地说：“我就是冬天。”</p>
+            <p><strong>พินอิน:</strong> Xuěrén dà dùzi yī tǐng, tā wánpí de shuō: "Wǒ jiùshì dōngtiān."</p>
+            <p><strong>คำอ่าน:</strong> เสวี่ย เหริน ต้า ตู้ จื่อ อี ถิ่ง, ทา หวัน ผี เตอ ชัว: "อั่ว จิ้ว ซื่อ ตง เทียน"</p>
+            <p><strong>ความหมาย:</strong> สโนว์แมนยืดพุงใหญ่ ๆ แล้วพูดอย่างซุกซนว่า "ฉันนี่แหละคือฤดูหนาว"</p>
+        </div>
+
+        <h2>📚 คำศัพท์น่ารู้ (学生词)</h2>
+        <div class="vocab-grid">
+            <div class="vocab-item"><div class="vocab-cn">春天</div><div class="vocab-py">chūntiān</div><div class="vocab-th">ฤดูใบไม้ผลิ</div></div>
+            <div class="vocab-item"><div class="vocab-cn">秋天</div><div class="vocab-py">qiūtiān</div><div class="vocab-th">ฤดูใบไม้ร่วง</div></div>
+            <div class="vocab-item"><div class="vocab-cn">雪人</div><div class="vocab-py">xuěrén</div><div class="vocab-th">สโนว์แมน</div></div>
+            <div class="vocab-item"><div class="vocab-cn">肚子</div><div class="vocab-py">dùzi</div><div class="vocab-th">ท้อง/พุง</div></div>
+            <div class="vocab-item"><div class="vocab-cn">顽皮</div><div class="vocab-py">wánpí</div><div class="vocab-th">ซุกซน</div></div>
+            <div class="vocab-item"><div class="vocab-cn">就是</div><div class="vocab-py">jiùshì</div><div class="vocab-th">ก็คือ</div></div>
+            <div class="vocab-item"><div class="vocab-cn">友好</div><div class="vocab-py">yǒuhǎo</div><div class="vocab-th">เป็นมิตร</div></div>
+            <div class="vocab-item"><div class="vocab-cn">外面</div><div class="vocab-py">wàimiàn</div><div class="vocab-th">ข้างนอก</div></div>
+            <div class="vocab-item"><div class="vocab-cn">下雪</div><div class="vocab-py">xiàxuě</div><div class="vocab-th">หิมะตก</div></div>
+            <div class="vocab-item"><div class="vocab-cn">咱们</div><div class="vocab-py">zánmen</div><div class="vocab-th">พวกเรา</div></div>
+            <div class="vocab-item"><div class="vocab-cn">教室</div><div class="vocab-py">jiàoshì</div><div class="vocab-th">ห้องเรียน</div></div>
+        </div>
+
+        <h2>🗣️ ประโยคสำคัญ (学句子)</h2>
+        <div class="sentence-box">
+            <p><strong>🇨🇳 老师和同学们对我很好。</strong></p>
+            <p class="py-text">Lǎo shī hé tóng xué men duì wǒ hěn yǒu hǎo.</p>
+            <p>🇹🇭 คุณครูและเพื่อนนักเรียนดีต่อฉันมาก</p>
+        </div>
+        <div class="sentence-box">
+            <p><strong>🇨🇳 外面下着雪呢。</strong></p>
+            <p class="py-text">Wài miàn xià zhe xuě ne.</p>
+            <p>🇹🇭 ข้างนอกหิมะกำลังตกอยู่ล่ะ</p>
+        </div>
+        <div class="sentence-box">
+            <p><strong>🇨🇳 你看，这就是咱们的教室。</strong></p>
+            <p class="py-text">Nǐ kàn, zhè jiù shì zán men de jiào shì.</p>
+            <p>🇹🇭 เธอดูสิ นี่ก็คือห้องเรียนของพวกเรา</p>
+        </div>
+
+        <hr style="border: 1px dashed #4ecdc4; margin: 30px 0;">
+        
+        <!-- ส่วนมัลติมีเดีย (ก่อนทำข้อสอบ) -->
+        <h2 style="border-bottom: none; text-align: center; color: #ff9f1c; margin-top: 0;">🎬 ทบทวนก่อนทำแบบทดสอบ</h2>
+        
+        <div style="text-align: center; margin: 20px 0;">
+            <video width="100%" controls style="border-radius: 12px; max-width: 600px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                <source src="เกาะสี่ฤดูสุดมหัศจรรย์.mp4" type="video/mp4">
+                เบราว์เซอร์ของคุณไม่รองรับการเล่นวิดีโอ
+            </video>
+        </div>
+
+        <div style="text-align: center; margin: 20px 0; background-color: #fff9e6; padding: 15px; border-radius: 10px;">
+            <p style="margin-top: 0; font-weight: bold; color: #e76f51;">🎧 ฟังเสียง: เมื่อสี่ฤดูแนะนำตัวเป็นภาษาจีน</p>
+            <audio controls style="width: 100%; max-width: 500px;">
+                <source src="เมื่อสี่ฤดูแนะนำตัวเป็นภาษาจีน.m4a" type="audio/mp4">
+                เบราว์เซอร์ของคุณไม่รองรับการเล่นไฟล์เสียง
+            </audio>
+        </div>
+
+    </div>
+
+    <!-- ส่วนของแบบทดสอบ -->
+    <div class="container quiz-box">
+        <h2>📝 มินิแบบทดสอบ บทที่ 1 (สุ่มคำถาม 45 ข้อ)</h2>
+        <h3 id="question-text">กำลังโหลดคำถาม...</h3>
+        
+        <div id="options-container"></div>
+        <p id="result"></p>
+        <button id="next-btn" onclick="loadRandomQuestion()">ข้อต่อไป ➔</button>
+    </div>
+
+    <script>
+        // คลังข้อสอบ บทที่ 1 ทั้งหมด 45 ข้อ
+        const quizQuestions = [
+            { question: '1. 春天 (chūntiān) แปลว่าอะไร?', options: ['ก. ฤดูร้อน', 'ข. ฤดูหนาว', 'ค. ฤดูใบไม้ผลิ'], answer: 'ค. ฤดูใบไม้ผลิ' },
+            { question: '2. 秋天 (qiūtiān) แปลว่าอะไร?', options: ['ก. ฤดูใบไม้ร่วง', 'ข. ฤดูร้อน', 'ค. ฤดูหนาว'], answer: 'ก. ฤดูใบไม้ร่วง' },
+            { question: '3. 雪人 (xuěrén) แปลว่าอะไร?', options: ['ก. ตู้เย็น', 'ข. สโนว์แมน', 'ค. ฝนตก'], answer: 'ข. สโนว์แมน' },
+            { question: '4. 肚子 (dùzi) แปลว่าอะไร?', options: ['ก. ท้อง/พุง', 'ข. ขา', 'ค. มือ'], answer: 'ก. ท้อง/พุง' },
+            { question: '5. 顽皮 (wánpí) แปลว่าอะไร?', options: ['ก. ใจดี', 'ข. ซุกซน', 'ค. ขยัน'], answer: 'ข. ซุกซน' },
+            { question: '6. 友好 (yǒuhǎo) แปลว่าอะไร?', options: ['ก. เป็นมิตร', 'ข. โมโห', 'ค. สนุก'], answer: 'ก. เป็นมิตร' },
+            { question: '7. 教室 (jiàoshì) แปลว่าอะไร?', options: ['ก. ร้านค้า', 'ข. ห้องเรียน', 'ค. สนามหญ้า'], answer: 'ข. ห้องเรียน' },
+            { question: '8. 咱们 (zánmen) แปลว่าอะไร?', options: ['ก. เขา', 'ข. คุณ', 'ค. พวกเรา'], answer: 'ค. พวกเรา' },
+            { question: '9. 外面 (wàimiàn) แปลว่าอะไร?', options: ['ก. ข้างนอก', 'ข. ข้างใน', 'ค. ข้างบน'], answer: 'ก. ข้างนอก' },
+            { question: '10. 下雪 (xiàxuě) แปลว่าอะไร?', options: ['ก. ลมพัด', 'ข. ฝนตก', 'ค. หิมะตก'], answer: 'ค. หิมะตก' },
+            { question: '11. ยอดหญ้า (草芽) มีลักษณะอย่างไร?', options: ['ก. 尖尖', 'ข. 圆圆'], answer: 'ก. 尖尖' },
+            { question: '12. ใบบัว (荷叶) มีลักษณะอย่างไร?', options: ['ก. 弯弯', 'ข. 圆圆'], answer: 'ข. 圆圆' },
+            { question: '13. รวงข้าว (谷穗) มีลักษณะอย่างไร?', options: ['ก. 弯弯', 'ข. 尖尖'], answer: 'ก. 弯弯' },
+            { question: '14. พุงของสโนว์แมน มีลักษณะอย่างไร?', options: ['ก. 大', 'ข. 小'], answer: 'ก. 大' },
+            { question: '15. 就是 (jiùshì) แปลว่าอะไร?', options: ['ก. ไม่ใช่', 'ข. ก็คือ/นี่แหละคือ'], answer: 'ข. ก็คือ/นี่แหละคือ' },
+            { question: '16. "我是春天。" (ฉันคือฤดูใบไม้ผลิ) ใครเป็นคนพูด?', options: ['ก. นกน้อย', 'ข. ยอดหญ้า'], answer: 'ข. ยอดหญ้า' },
+            { question: '17. "我是夏天。" (ฉันคือฤดูร้อน) ใครเป็นคนพูด?', options: ['ก. ใบบัว', 'ข. กบ'], answer: 'ก. ใบบัว' },
+            { question: '18. "我是秋天。" (ฉันคือฤดูใบไม้ร่วง) ใครเป็นคนพูด?', options: ['ก. หญ้า', 'ข. รวงข้าว'], answer: 'ข. รวงข้าว' },
+            { question: '19. "我就是冬天。" (ฉันคือฤดูหนาว) ใครเป็นคนพูด?', options: ['ก. สโนว์แมน', 'ข. เด็กน้อย'], answer: 'ก. สโนว์แมน' },
+            { question: '20. การโค้งคำนับ (鞠着躬) เป็นท่าทางของใคร?', options: ['ก. ยอดหญ้า', 'ข. รวงข้าว'], answer: 'ข. รวงข้าว' },
+            { question: '21. 草芽 ____ ，他对小鸟说...', options: ['ก. 尖尖', 'ข. 圆圆'], answer: 'ก. 尖尖' },
+            { question: '22. 荷叶 ____ ，他对青蛙说...', options: ['ก. 弯弯', 'ข. 圆圆'], answer: 'ข. 圆圆' },
+            { question: '23. 雪人 ____ 一挺...', options: ['ก. 大肚子', 'ข. 小肚子'], answer: 'ก. 大肚子' },
+            { question: '24. 老师和同学们对我 ____', options: ['ก. 漂亮', 'ข. 很好'], answer: 'ข. 很好' },
+            { question: '25. 外面 ____ 雪呢', options: ['ก. 下着', 'ข. 在'], answer: 'ก. 下着' },
+            { question: '26. "นี่คือห้องเรียนของพวกเรา" ในภาษาจีนคือข้อใด?', options: ['ก. 这就是咱们的教室', 'ข. 教室在这里'], answer: 'ก. 这就是咱们的教室' },
+            { question: '27. "ฤดูใบไม้ร่วงมาแล้ว" ในภาษาจีนคือข้อใด?', options: ['ก. 春天来了', 'ข. 秋天来了'], answer: 'ข. 秋天来了' },
+            { question: '28. ประโยคใดแสดงถึงความเป็นมิตร?', options: ['ก. 老师对我很好', 'ข. 我去教室'], answer: 'ก. 老师对我很好' },
+            { question: '29. "尖尖" (jiān jiān) แปลว่าอะไร?', options: ['ก. กลม', 'ข. แหลม'], answer: 'ข. แหลม' },
+            { question: '30. "圆圆" (yuán yuán) แปลว่าอะไร?', options: ['ก. กลม', 'ข. โค้ง'], answer: 'ก. กลม' },
+            { question: '31. "弯弯" (wān wān) แปลว่าอะไร?', options: ['ก. ตรง', 'ข. โค้ง/งอ'], answer: 'ข. โค้ง/งอ' },
+            { question: '32. คำขยาย "顽皮" มักใช้กับใครในบทนี้?', options: ['ก. ครู', 'ข. สโนว์แมน'], answer: 'ข. สโนว์แมน' },
+            { question: '33. 咱们 (zánmen) ต่างจาก เรา (wǒmen) อย่างไร?', options: ['ก. รวมผู้ฟัง', 'ข. ไม่รวมผู้ฟัง'], answer: 'ก. รวมผู้ฟัง' },
+            { question: '34. "下着雪" (xià zhe xuě) บอกสถานะอะไร?', options: ['ก. หิมะกำลังตก', 'ข. หิมะหยุดตก'], answer: 'ก. หิมะกำลังตก' },
+            { question: '35. "你看" (nǐ kàn) แปลว่าอะไร?', options: ['ก. เธอดูสิ', 'ข. เธอไปสิ'], answer: 'ก. เธอดูสิ' },
+            { question: '36. ตัวอักษร "草" (หญ้า) มีส่วนประกอบด้านบนคืออะไร?', options: ['ก. 艹', 'ข. 氵'], answer: 'ก. 艹' },
+            { question: '37. ตัวอักษร "雪" (หิมะ) มีส่วนประกอบด้านบนคืออะไร?', options: ['ก. 雨', 'ข. 𥫗'], answer: 'ก. 雨' },
+            { question: '38. ตัวอักษร "春" (ใบไม้ผลิ) มีส่วนประกอบด้านล่างคืออะไร?', options: ['ก. 日', 'ข. 月'], answer: 'ก. 日' },
+            { question: '39. คำว่า "หนาว" ในภาษาจีนคือตัวใด?', options: ['ก. 凉', 'ข. 热'], answer: 'ก. 凉' },
+            { question: '40. คำว่า "ท้องฟ้า" ในภาษาจีนคือตัวใด?', options: ['ก. 空', 'ข. 山'], answer: 'ก. 空' },
+            { question: '46. แปลประโยค: 老师和同学们对我很好', options: ['ก. ครูและเพื่อนดีต่อฉันมาก', 'ข. ฉันชอบครูและเพื่อน'], answer: 'ก. ครูและเพื่อนดีต่อฉันมาก' },
+            { question: '47. แปลประโยค: นี่คือห้องเรียนของเรา', options: ['ก. 这就是咱们的教室', 'ข. 那是教室'], answer: 'ก. 这就是咱们的教室' },
+            { question: '48. แปลประโยค: ฤดูหนาว', options: ['ก. 冬天', 'ข. 夏天'], answer: 'ก. 冬天' },
+            { question: '49. แปลประโยค: สโนว์แมนซุกซน', options: ['ก. 顽皮的雪人', 'ข. 友好的雪人'], answer: 'ก. 顽皮的雪人' },
+            { question: '50. แปลประโยค: หิมะกำลังตก', options: ['ก. 下着雪呢', 'ข. 下雪了'], answer: 'ก. 下着雪呢' }
+        ];
+
+        let currentQuestion = {};
+
+        function loadRandomQuestion() {
+            document.getElementById("next-btn").style.display = "none";
+            document.getElementById("result").innerHTML = "";
+            
+            // 1. ดึงข้อมูลคำถามที่เคยตอบไปแล้วจาก localStorage
+            let askedQuestions = JSON.parse(localStorage.getItem('askedQuestions_P4_Ch1')) || [];
+
+            // 2. ตรวจสอบว่าถ้าทำข้อสอบครบ 45 ข้อแล้ว ให้รีเซ็ตความจำใหม่
+            if (askedQuestions.length >= quizQuestions.length) {
+                alert("🎉 ยินดีด้วย! ทำข้อสอบครบทุกข้อแล้ว ระบบจะเริ่มสุ่มคำถามชุดใหม่ให้ครับ");
+                askedQuestions = []; 
+                localStorage.removeItem('askedQuestions_P4_Ch1');
+            }
+
+            // 3. กรอง (Filter) เอาเฉพาะข้อที่ "ยังไม่เคยถาม" มาสุ่ม
+            const availableQuestions = quizQuestions.filter((q, index) => !askedQuestions.includes(index));
+            
+            // 4. สุ่มคำถามจากข้อที่เหลืออยู่
+            const randomIndex = Math.floor(Math.random() * availableQuestions.length);
+            currentQuestion = availableQuestions[randomIndex];
+
+            // 5. บันทึกลงสมุดความจำ
+            const originalIndex = quizQuestions.indexOf(currentQuestion);
+            askedQuestions.push(originalIndex);
+            localStorage.setItem('askedQuestions_P4_Ch1', JSON.stringify(askedQuestions));
+
+            // 6. แสดงผลคำถามและปุ่มตอบ
+            const optionsContainer = document.getElementById("options-container");
+            optionsContainer.innerHTML = ""; 
+
+            // แสดงข้อความบอกความคืบหน้า
+            document.getElementById("question-text").innerText = `(ข้อที่ ${askedQuestions.length}/${quizQuestions.length}) ` + currentQuestion.question;
+
+            currentQuestion.options.forEach(option => {
+                const btn = document.createElement("button");
+                btn.className = "option-btn";
+                btn.innerText = option;
+                btn.onclick = () => checkAnswer(option, btn);
+                optionsContainer.appendChild(btn);
+            });
+        }
+
+        function checkAnswer(selectedOption, clickedButton) {
+            const resultText = document.getElementById("result");
+            const allButtons = document.querySelectorAll(".option-btn");
+
+            allButtons.forEach(btn => btn.disabled = true);
+
+            if (selectedOption === currentQuestion.answer) {
+                resultText.style.color = "#2a9d8f";
+                resultText.innerHTML = "🎉 เก่งมาก! ตอบถูกต้องครับ";
+                clickedButton.style.backgroundColor = "#2a9d8f"; 
+            } else {
+                resultText.style.color = "#e76f51";
+                resultText.innerHTML = "❌ ยังไม่ใช่นะครับ คำตอบที่ถูกคือ: " + currentQuestion.answer;
+                clickedButton.style.backgroundColor = "#e76f51"; 
+            }
+
+            document.getElementById("next-btn").style.display = "inline-block";
+        }
+
+        window.onload = loadRandomQuestion;
+    </script>
+
+</body>
+</html>

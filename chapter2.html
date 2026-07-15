@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สนุกกับภาษาจีน ป.4 - บทที่ 2</title>
+    <style>
+        body { font-family: 'Sarabun', sans-serif; background-color: #f0f8ff; color: #333; margin: 0; padding: 20px; display: flex; flex-direction: column; align-items: center; }
+        .container { background-color: #ffffff; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); max-width: 700px; width: 100%; padding: 30px; margin-bottom: 20px; }
+        h1 { color: #d9534f; text-align: center; }
+        h2 { color: #f0ad4e; border-bottom: 2px dashed #f0ad4e; padding-bottom: 5px; margin-top: 10px; }
+        h3 { color: #d9534f; margin-bottom: 10px; margin-top: 25px; }
+        .back-btn { display: inline-block; background: #4ecdc4; color: white; padding: 10px 15px; text-decoration: none; border-radius: 8px; margin-bottom: 15px; font-weight: bold; }
+        
+        /* สไตล์สำหรับรูปภาพแต่ละหัวข้อ */
+        .season-img {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            display: block;
+            margin: 0 auto 15px auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .poem-box { background-color: #fdf5e6; padding: 15px; border-radius: 10px; margin: 10px 0 20px 0; border-left: 5px solid #f0ad4e; }
+        .poem-box p { margin: 8px 0; }
+        
+        .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 15px; }
+        .vocab-item { background-color: #fcf8e3; padding: 10px; border-radius: 8px; text-align: center; border: 1px solid #faebcc; }
+        .vocab-cn { font-size: 20px; font-weight: bold; color: #8a6d3b; }
+        .vocab-py { font-size: 14px; color: #d9534f; font-style: italic; margin-bottom: 3px; }
+        .vocab-th { font-size: 14px; color: #555; }
+
+        .sentence-box { background-color: #e9f0f5; padding: 15px; border-radius: 10px; margin: 10px 0; border-left: 5px solid #5bc0de; }
+        .sentence-box p { margin: 5px 0; }
+        .py-text { color: #666; font-style: italic; font-size: 15px; }
+
+        .quiz-box { background-color: #e9ecef; padding: 20px; border-radius: 10px; text-align: center; }
+        .option-btn { background-color: #f0ad4e; color: white; border: none; padding: 10px 20px; margin: 5px; border-radius: 8px; cursor: pointer; font-size: 16px; transition: 0.3s; display: block; width: 100%; text-align: left; }
+        .option-btn:hover { background-color: #ec971f; }
+        .option-btn:disabled { background-color: #cccccc; cursor: not-allowed; }
+        #result { font-weight: bold; margin-top: 15px; font-size: 18px; }
+        #next-btn { background-color: #d9534f; color: white; border: none; padding: 10px 20px; margin-top: 15px; border-radius: 8px; cursor: pointer; font-size: 16px; display: none; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <a href="index.html" class="back-btn">⬅️ กลับหน้าสารบัญ</a>
+        
+        <h1>บทที่ 2: ฤดูใบไม้ร่วง (秋天) 🍁🍂</h1>
+
+        <!-- ภาพอินโฟกราฟิก (Hero Section) -->
+        <img src="สอนจีนเรื่องฤดูและการถามทาง.png" alt="อินโฟกราฟิกฤดูใบไม้ร่วงและการถามทาง" style="width: 100%; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        
+        <h2>📖 เรียนบทบรรยาย (学课文)</h2>
+        
+        <h3>บรรยากาศทั่วไป</h3>
+        <!-- แทรกรูปที่ 1 ตรงนี้ -->
+        <img src="pic2.1.png" alt="บรรยากาศทั่วไป" class="season-img">
+        <div class="poem-box">
+            <p><strong>ภาษาจีน:</strong> 天气凉了，树叶黄了，一片片叶子从树上落下来。</p>
+            <p><strong>พินอิน:</strong> Tiānqì liáng le, shùyè huáng le, yī piàn piàn yèzi cóng shù shàng luò xiàlai.</p>
+            <p><strong>ความหมาย:</strong> อากาศเริ่มเย็นลง ใบไม้เปลี่ยนเป็นสีเหลือง ใบไม้ร่วงหล่นลงมาจากต้นทีละใบ ๆ</p>
+        </div>
+
+        <h3>ท้องฟ้าและฝูงนก</h3>
+        <!-- แทรกรูปที่ 2 ตรงนี้ -->
+        <img src="pic2.2.png" alt="ท้องฟ้าและฝูงนก" class="season-img">
+        <div class="poem-box">
+            <p><strong>ภาษาจีน:</strong> 天空那么蓝，那么高。一群大雁往南飞，一会儿排成“人”字，一会儿排成“一”字。</p>
+            <p><strong>พินอิน:</strong> Tiānkōng nàme lán, nàme gāo. Yī qún dàyàn wǎng nán fēi, yīhuìr pái chéng gè "rén" zì, yīhuìr pái chéng gè "yī" zì.</p>
+            <p><strong>ความหมาย:</strong> ท้องฟ้าทั้งฟ้าและสูง ฝูงห่านป่าบินไปทางใต้ เดี๋ยวก็จัดแถวเป็นรูป "คน" (人) เดี๋ยวก็จัดแถวเป็นรูป "หนึ่ง" (一)</p>
+        </div>
+
+        <h2>📚 คำศัพท์น่ารู้ (学生词)</h2>
+        <div class="vocab-grid">
+            <div class="vocab-item"><div class="vocab-cn">天空</div><div class="vocab-py">tiānkōng</div><div class="vocab-th">ท้องฟ้า</div></div>
+            <div class="vocab-item"><div class="vocab-cn">那么</div><div class="vocab-py">nàme</div><div class="vocab-th">ขนาดนั้น/อย่างนั้น</div></div>
+            <div class="vocab-item"><div class="vocab-cn">一会儿</div><div class="vocab-py">yīhuìr</div><div class="vocab-th">สักครู่/ประเดี๋ยว</div></div>
+            <div class="vocab-item"><div class="vocab-cn">请问</div><div class="vocab-py">qǐngwèn</div><div class="vocab-th">ขอถามหน่อย</div></div>
+            <div class="vocab-item"><div class="vocab-cn">图书馆</div><div class="vocab-py">túshūguǎn</div><div class="vocab-th">ห้องสมุด</div></div>
+            <div class="vocab-item"><div class="vocab-cn">大概</div><div class="vocab-py">dàgài</div><div class="vocab-th">ประมาณ</div></div>
+            <div class="vocab-item"><div class="vocab-cn">商店</div><div class="vocab-py">shāngdiàn</div><div class="vocab-th">ร้านค้า</div></div>
+            <div class="vocab-item"><div class="vocab-cn">一直</div><div class="vocab-py">yīzhí</div><div class="vocab-th">ตรงไป/ตลอด</div></div>
+            <div class="vocab-item"><div class="vocab-cn">分钟</div><div class="vocab-py">fēnzhōng</div><div class="vocab-th">นาที</div></div>
+            <div class="vocab-item"><div class="vocab-cn">气温</div><div class="vocab-py">qìwēn</div><div class="vocab-th">อุณหภูมิ</div></div>
+        </div>
+
+        <h2>🗣️ ประโยคสำคัญ (学句子)</h2>
+        <!-- แทรกรูปที่ 3 ตรงนี้ -->
+        <img src="pic2.3.png" alt="ประโยคสำคัญ การถามทาง" class="season-img">
+        
+        <div class="sentence-box">
+            <p><strong>🇨🇳 请问，图书馆在哪儿？</strong></p>
+            <p class="py-text">Qǐng wèn, tú shū guǎn zài nǎr?</p>
+            <p>🇹🇭 ขอถามหน่อยครับ ห้องสมุดอยู่ที่ไหน?</p>
+        </div>
+        <div class="sentence-box">
+            <p><strong>🇨🇳 从这儿一直往前走，十分钟就到了。</strong></p>
+            <p class="py-text">Cóng zhèr yì zhí wǎng qián zǒu, shí fēn zhōng jiù dào le.</p>
+            <p>🇹🇭 จากตรงนี้เดินตรงไปเรื่อย ๆ 10 นาทีก็ถึงแล้ว</p>
+        </div>
+        <div class="sentence-box">
+            <p><strong>🇨🇳 秋天来了，天气越来越凉了。</strong></p>
+            <p class="py-text">Qiū tiān lái le, tiān qì yuè lái yuè liáng le.</p>
+            <p>🇹🇭 ฤดูใบไม้ร่วงมาแล้ว อากาศก็ยิ่งเย็นลงเรื่อย ๆ</p>
+        </div>
+
+        <hr style="border: 1px dashed #f0ad4e; margin: 30px 0;">
+        
+        <!-- ส่วนมัลติมีเดีย (ก่อนทำข้อสอบ) -->
+        <h2 style="border-bottom: none; text-align: center; color: #d9534f; margin-top: 0;">🎬 ทบทวนก่อนทำแบบทดสอบ</h2>
+        
+        <div style="text-align: center; margin: 20px 0;">
+            <video width="100%" controls style="border-radius: 12px; max-width: 600px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                <source src="การผจญภัยฤดูใบไม้ร่วง.mp4" type="video/mp4">
+                เบราว์เซอร์ของคุณไม่รองรับการเล่นวิดีโอ
+            </video>
+        </div>
+
+        <div style="text-align: center; margin: 20px 0; background-color: #fdf5e6; padding: 15px; border-radius: 10px;">
+            <p style="margin-top: 0; font-weight: bold; color: #d9534f;">🎧 ฟังเสียง: จากนกอพยพสู่การถามทางภาษาจีน</p>
+            <audio controls style="width: 100%; max-width: 500px;">
+                <source src="จากนกอพยพสู่การถามทางภาษาจีน.m4a" type="audio/mp4">
+                เบราว์เซอร์ของคุณไม่รองรับการเล่นไฟล์เสียง
+            </audio>
+        </div>
+
+    </div>
+
+    <!-- ส่วนของแบบทดสอบ -->
+    <div class="container quiz-box">
+        <h2>📝 มินิแบบทดสอบ บทที่ 2 (สุ่มคำถาม)</h2>
+        <h3 id="question-text">กำลังโหลดคำถาม...</h3>
+        
+        <div id="options-container"></div>
+        <p id="result"></p>
+        <button id="next-btn" onclick="loadRandomQuestion()">ข้อต่อไป ➔</button>
+    </div>
+
+    <script>
+        // คลังข้อสอบ บทที่ 2 
+        const quizQuestions = [
+            { question: '1. 天空 (tiānkōng) แปลว่าอะไร?', options: ['ก. พื้นดิน', 'ข. ท้องฟ้า'], answer: 'ข. ท้องฟ้า' },
+            { question: '2. 一会儿 (yíhuìr) แปลว่าอะไร?', options: ['ก. สักครู่', 'ข. นานมาก'], answer: 'ก. สักครู่' },
+            { question: '3. 请问 (qǐngwèn) แปลว่าอะไร?', options: ['ก. ขอถามหน่อย', 'ข. ขอโทษ'], answer: 'ก. ขอถามหน่อย' },
+            { question: '4. 图书馆 (túshūguǎn) แปลว่าอะไร?', options: ['ก. ห้องสมุด', 'ข. ร้านหนังสือ'], answer: 'ก. ห้องสมุด' },
+            { question: '5. 大概 (dàgài) แปลว่าอะไร?', options: ['ก. แน่นอน', 'ข. ประมาณ/ราวๆ'], answer: 'ข. ประมาณ/ราวๆ' },
+            { question: '6. 商店 (shāngdiàn) แปลว่าอะไร?', options: ['ก. โรงเรียน', 'ข. ร้านค้า'], answer: 'ข. ร้านค้า' },
+            { question: '7. 一直 (yìzhí) แปลว่าอะไร?', options: ['ก. ตรงไป/ตลอด', 'ข. เลี้ยว'], answer: 'ก. ตรงไป/ตลอด' },
+            { question: '8. 分钟 (fēnzhōng) แปลว่าอะไร?', options: ['ก. นาที', 'ข. ชั่วโมง'], answer: 'ก. นาที' },
+            { question: '9. 气温 (qìwēn) แปลว่าอะไร?', options: ['ก. อากาศ', 'ข. อุณหภูมิ'], answer: 'ข. อุณหภูมิ' },
+            { question: '10. 那么 (nàme) แปลว่าอะไร?', options: ['ก. อย่างนี้', 'ข. ขนาดนั้น/อย่างนั้น'], answer: 'ข. ขนาดนั้น/อย่างนั้น' },
+            { question: '11. ห่านป่า (大雁) ในบทนี้บินไปทิศใด?', options: ['ก. 南 (ใต้)', 'ข. 北 (เหนือ)'], answer: 'ก. 南 (ใต้)' },
+            { question: '12. ห่านป่าจัดแถวเป็นรูปตัวอักษรใดบ้าง?', options: ['ก. "人" และ "一"', 'ข. "口" และ "日"'], answer: 'ก. "人" และ "一"' },
+            { question: '13. อากาศในฤดูใบไม้ร่วง (天气) เป็นอย่างไร?', options: ['ก. 凉 (เย็น)', 'ข. 热 (ร้อน)'], answer: 'ก. 凉 (เย็น)' },
+            { question: '14. ใบไม้ในฤดูใบไม้ร่วง (树叶) เป็นสีอะไร?', options: ['ก. 绿 (เขียว)', 'ข. 黄 (เหลือง)'], answer: 'ข. 黄 (เหลือง)' },
+            { question: '15. ห้าสิบเมตร เขียนเป็นภาษาจีนอย่างไร?', options: ['ก. 五十米', 'ข. 五十里'], answer: 'ก. 五十米' },
+            { question: '16. ใบไม้ร่วงหล่นมาจากที่ไหน?', options: ['ก. 树上 (บนต้นไม้)', 'ข. 天空 (ท้องฟ้า)'], answer: 'ก. 树上 (บนต้นไม้)' },
+            { question: '17. ท้องฟ้าในฤดูใบไม้ร่วงเป็นอย่างไร?', options: ['ก. 蓝 และ 高 (ฟ้าและสูง)', 'ข. 红 และ 低 (แดงและต่ำ)'], answer: 'ก. 蓝 และ 高 (ฟ้าและสูง)' },
+            { question: '18. อากาศเปลี่ยนจากร้อนเป็นอะไร?', options: ['ก. 凉 (เย็น)', 'ข. 雪 (หิมะ)'], answer: 'ก. 凉 (เย็น)' },
+            { question: '19. "一片片叶子" หมายถึงอะไร?', options: ['ก. ใบไม้หนึ่งใบ', 'ข. ใบไม้ทีละใบๆ'], answer: 'ข. ใบไม้ทีละใบๆ' },
+            { question: '20. 请问，图书馆 ____ ？', options: ['ก. 在哪儿', 'ข. 怎么走'], answer: 'ก. 在哪儿' },
+            { question: '21. ____ 走，大概五十米', options: ['ก. 往后', 'ข. 往前'], answer: 'ข. 往前' },
+            { question: '22. 商店 ____ 走？', options: ['ก. 怎么', 'ข. 什么'], answer: 'ก. 怎么' },
+            { question: '23. 从这儿一直往前走，十分钟 ____ 到了', options: ['ก. 就', 'ข. 才'], answer: 'ก. 就' },
+            { question: '24. "一直往前走" แปลว่าอะไร?', options: ['ก. เดินเลี้ยวซ้าย', 'ข. เดินตรงไปข้างหน้า'], answer: 'ข. เดินตรงไปข้างหน้า' },
+            { question: '25. "就在那儿" แปลว่าอะไร?', options: ['ก. ก็อยู่ที่นั่นแหละ', 'ข. ไม่ได้อยู่ที่นั่น'], answer: 'ก. ก็อยู่ที่นั่นแหละ' },
+            { question: '26. 天气越来越 ____ 了', options: ['ก. 凉', 'ข. 黄'], answer: 'ก. 凉' },
+            { question: '27. 气温越来越 ____ 了', options: ['ก. 低', 'ข. 高'], answer: 'ก. 低' },
+            { question: '28. "越来越低" แปลว่าอะไร?', options: ['ก. ยิ่งต่ำลงเรื่อยๆ', 'ข. ยิ่งสูงขึ้นเรื่อยๆ'], answer: 'ก. ยิ่งต่ำลงเรื่อยๆ' },
+            { question: '29. "树叶黄了" บอกการเปลี่ยนแปลงอะไร?', options: ['ก. ใบไม้เป็นสีเหลืองแล้ว', 'ข. ใบไม้หายไปแล้ว'], answer: 'ก. ใบไม้เป็นสีเหลืองแล้ว' },
+            { question: '30. คำว่า "ห่านป่า" คือคำใด?', options: ['ก. 大雁', 'ข. 小鸟'], answer: 'ก. 大雁' },
+            { question: '31. "南" (nán) คือทิศใด?', options: ['ก. เหนือ', 'ข. ใต้'], answer: 'ข. ใต้' },
+            { question: '32. "排成" (pái chéng) แปลว่าอะไร?', options: ['ก. จัดแถวเป็น', 'ข. บินหายไป'], answer: 'ก. จัดแถวเป็น' },
+            { question: '33. เรียงประโยค: 来了 / 秋天 / 啊 / ！', options: ['ก. 啊！秋天来了！', 'ข. 秋天来了啊！'], answer: 'ก. 啊！秋天来了！' },
+            { question: '34. เรียงประโยค: 怎么 / 商店 / 走 / ？ / 请问', options: ['ก. 请问，商店怎么走？', 'ข. 商店怎么走请问？'], answer: 'ก. 请问，商店怎么走？' },
+            { question: '35. แปล: ท้องฟ้าสวยมาก', options: ['ก. 天空那么蓝', 'ข. 天气凉了'], answer: 'ก. 天空那么蓝' }
+        ];
+
+        let currentQuestion = {};
+
+        function loadRandomQuestion() {
+            document.getElementById("next-btn").style.display = "none";
+            document.getElementById("result").innerHTML = "";
+            
+            let askedQuestions = JSON.parse(localStorage.getItem('askedQuestions_P4_Ch2')) || [];
+
+            if (askedQuestions.length >= quizQuestions.length) {
+                alert("🎉 ยินดีด้วย! ทำข้อสอบบทที่ 2 ครบทุกข้อแล้ว ระบบจะเริ่มสุ่มคำถามชุดใหม่ให้ครับ");
+                askedQuestions = []; 
+                localStorage.removeItem('askedQuestions_P4_Ch2');
+            }
+
+            const availableQuestions = quizQuestions.filter((q, index) => !askedQuestions.includes(index));
+            const randomIndex = Math.floor(Math.random() * availableQuestions.length);
+            currentQuestion = availableQuestions[randomIndex];
+
+            const originalIndex = quizQuestions.indexOf(currentQuestion);
+            askedQuestions.push(originalIndex);
+            localStorage.setItem('askedQuestions_P4_Ch2', JSON.stringify(askedQuestions));
+
+            const optionsContainer = document.getElementById("options-container");
+            optionsContainer.innerHTML = ""; 
+
+            document.getElementById("question-text").innerText = `(ข้อที่ ${askedQuestions.length}/${quizQuestions.length}) ` + currentQuestion.question;
+
+            currentQuestion.options.forEach(option => {
+                const btn = document.createElement("button");
+                btn.className = "option-btn";
+                btn.innerText = option;
+                btn.onclick = () => checkAnswer(option, btn);
+                optionsContainer.appendChild(btn);
+            });
+        }
+
+        function checkAnswer(selectedOption, clickedButton) {
+            const resultText = document.getElementById("result");
+            const allButtons = document.querySelectorAll(".option-btn");
+
+            allButtons.forEach(btn => btn.disabled = true);
+
+            if (selectedOption === currentQuestion.answer) {
+                resultText.style.color = "#2a9d8f";
+                resultText.innerHTML = "🎉 เก่งมาก! ตอบถูกต้องครับ";
+                clickedButton.style.backgroundColor = "#2a9d8f"; 
+            } else {
+                resultText.style.color = "#d9534f";
+                resultText.innerHTML = "❌ ยังไม่ใช่นะครับ คำตอบที่ถูกคือ: " + currentQuestion.answer;
+                clickedButton.style.backgroundColor = "#d9534f"; 
+            }
+
+            document.getElementById("next-btn").style.display = "inline-block";
+        }
+
+        window.onload = loadRandomQuestion;
+    </script>
+
+</body>
+</html>
