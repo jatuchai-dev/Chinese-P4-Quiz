@@ -100,6 +100,9 @@
     <div class="container">
         <h1>บทที่ 1: มหัศจรรย์สี่ฤดู (四季) 🌸☀️🍁❄️</h1>
         
+        <!-- ภาพอินโฟกราฟิก (Hero Section) -->
+        <img src="info_c1.png" alt="อินโฟกราฟิกสี่ฤดู" style="width: 100%; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+
         <h2>📖 เรียนบทกลอน (学课文)</h2>
         
         <h3>🌸 ฤดูใบไม้ผลิ</h3>
@@ -155,6 +158,27 @@
         <div class="sentence-box">
             <p><strong>🇨🇳 你看，这就是咱们的教室。</strong><br>🇹🇭 เธอดูสิ นี่ก็คือห้องเรียนของพวกเรา</p>
         </div>
+
+        <hr style="border: 1px dashed #4ecdc4; margin: 30px 0;">
+        
+        <!-- ส่วนมัลติมีเดีย (ก่อนทำข้อสอบ) -->
+        <h2 style="border-bottom: none; text-align: center; color: #ff9f1c; margin-top: 0;">🎬 ทบทวนก่อนทำแบบทดสอบ</h2>
+        
+        <div style="text-align: center; margin: 20px 0;">
+            <video width="100%" controls style="border-radius: 12px; max-width: 600px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+                <source src="เกมมหัศจรรย์สี่ฤดู.mp4" type="video/mp4">
+                เบราว์เซอร์ของคุณไม่รองรับการเล่นวิดีโอ
+            </video>
+        </div>
+
+        <div style="text-align: center; margin: 20px 0; background-color: #fff9e6; padding: 15px; border-radius: 10px;">
+            <p style="margin-top: 0; font-weight: bold; color: #e76f51;">🎧 ฟังเสียง: เมื่อสี่ฤดูแนะนำตัวเป็นภาษาจีน</p>
+            <audio controls style="width: 100%; max-width: 500px;">
+                <source src="เมื่อสี่ฤดูแนะนำตัวเป็นภาษาจีน.m4a" type="audio/mp4">
+                เบราว์เซอร์ของคุณไม่รองรับการเล่นไฟล์เสียง
+            </audio>
+        </div>
+
     </div>
 
     <!-- ส่วนของแบบทดสอบ -->
@@ -223,14 +247,14 @@
             document.getElementById("next-btn").style.display = "none";
             document.getElementById("result").innerHTML = "";
             
-            // 1. ดึงข้อมูลคำถามที่เคยตอบไปแล้วจาก localStorage (ถ้ายังไม่มีให้สร้างเป็น Array ว่างๆ)
+            // 1. ดึงข้อมูลคำถามที่เคยตอบไปแล้วจาก localStorage
             let askedQuestions = JSON.parse(localStorage.getItem('askedQuestions_P4_Ch1')) || [];
 
             // 2. ตรวจสอบว่าถ้าทำข้อสอบครบ 45 ข้อแล้ว ให้รีเซ็ตความจำใหม่
             if (askedQuestions.length >= quizQuestions.length) {
                 alert("🎉 ยินดีด้วย! ทำข้อสอบครบทุกข้อแล้ว ระบบจะเริ่มสุ่มคำถามชุดใหม่ให้ครับ");
                 askedQuestions = []; 
-                localStorage.removeItem('askedQuestions_P4_Ch1'); // ล้างความจำเก่า
+                localStorage.removeItem('askedQuestions_P4_Ch1');
             }
 
             // 3. กรอง (Filter) เอาเฉพาะข้อที่ "ยังไม่เคยถาม" มาสุ่ม
@@ -240,17 +264,16 @@
             const randomIndex = Math.floor(Math.random() * availableQuestions.length);
             currentQuestion = availableQuestions[randomIndex];
 
-            // 5. หาว่าข้อที่สุ่มได้นี้คือ Index ที่เท่าไหร่ในคลังข้อสอบหลัก แล้วบันทึกลงสมุดความจำ (localStorage)
+            // 5. บันทึกลงสมุดความจำ
             const originalIndex = quizQuestions.indexOf(currentQuestion);
             askedQuestions.push(originalIndex);
             localStorage.setItem('askedQuestions_P4_Ch1', JSON.stringify(askedQuestions));
 
             // 6. แสดงผลคำถามและปุ่มตอบ
-            document.getElementById("question-text").innerText = currentQuestion.question;
             const optionsContainer = document.getElementById("options-container");
             optionsContainer.innerHTML = ""; 
 
-            // แสดงข้อความบอกความคืบหน้า (เช่น ข้อที่ 1/45) ไว้บนปุ่มนิดนึง
+            // แสดงข้อความบอกความคืบหน้า
             document.getElementById("question-text").innerText = `(ข้อที่ ${askedQuestions.length}/${quizQuestions.length}) ` + currentQuestion.question;
 
             currentQuestion.options.forEach(option => {
@@ -281,7 +304,6 @@
             document.getElementById("next-btn").style.display = "inline-block";
         }
 
-        // โหลดคำถามแรกเมื่อเปิดหน้าเว็บ
         window.onload = loadRandomQuestion;
     </script>
 
