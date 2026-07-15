@@ -36,10 +36,10 @@
         /* สไตล์สำหรับรูปภาพแต่ละฤดู */
         .season-img {
             width: 100%;
-            max-width: 500px; /* จำกัดความกว้างไม่ให้ล้นจอคอม */
+            max-width: 500px; 
             height: auto;
             display: block;
-            margin: 0 auto 15px auto; /* จัดกึ่งกลางและเว้นระยะด้านล่าง */
+            margin: 0 auto 15px auto; 
             border-radius: 12px;
             box-shadow: 0 4px 8px rgba(0,0,0,0.1);
         }
@@ -52,6 +52,7 @@
             margin: 10px 0 20px 0;
             border-left: 5px solid #ffd166;
         }
+        .poem-box p { margin: 8px 0; }
         
         /* สไตล์ตารางคำศัพท์ */
         .vocab-grid {
@@ -68,6 +69,7 @@
             border: 1px solid #bde0fe;
         }
         .vocab-cn { font-size: 20px; font-weight: bold; color: #023e8a; }
+        .vocab-py { font-size: 14px; color: #ff9f1c; font-style: italic; margin-bottom: 3px; }
         .vocab-th { font-size: 14px; color: #555; }
 
         /* สไตล์กล่องประโยค */
@@ -78,6 +80,8 @@
             margin: 10px 0;
             border-left: 5px solid #84a98c;
         }
+        .sentence-box p { margin: 5px 0; }
+        .py-text { color: #666; font-style: italic; font-size: 15px; }
 
         /* สไตล์แบบทดสอบ */
         .quiz-box { background-color: #e9ecef; padding: 20px; border-radius: 10px; text-align: center; }
@@ -109,6 +113,8 @@
         <img src="spring.png" alt="ฤดูใบไม้ผลิ" class="season-img">
         <div class="poem-box">
             <p><strong>ภาษาจีน:</strong> 草芽尖尖，他对小鸟说：“我是春天。”</p>
+            <p><strong>พินอิน:</strong> Cǎo yá jiān jiān, tā duì xiǎo niǎo shuō: "Wǒ shì chūntiān."</p>
+            <p><strong>คำอ่าน:</strong> เฉ่า หยา เจียน เจียน, ทา ตุ้ย เสี่ยว เหนี่ยว ชัว: "อั่ว ซื่อ ชุน เทียน"</p>
             <p><strong>ความหมาย:</strong> ยอดหญ้าแหลม ๆ บอกกับนกน้อยว่า "ฉันคือฤดูใบไม้ผลิ"</p>
         </div>
 
@@ -116,6 +122,8 @@
         <img src="summer.png" alt="ฤดูร้อน" class="season-img">
         <div class="poem-box">
             <p><strong>ภาษาจีน:</strong> 荷叶圆圆，他对青蛙说：“我是夏天。”</p>
+            <p><strong>พินอิน:</strong> Hé yè yuán yuán, tā duì qīngwā shuō: "Wǒ shì xiàtiān."</p>
+            <p><strong>คำอ่าน:</strong> เหอ เยี่ย หยวน หยวน, ทา ตุ้ย ชิง วา ชัว: "อั่ว ซื่อ เซี่ย เทียน"</p>
             <p><strong>ความหมาย:</strong> ใบบัวกลม ๆ บอกกับกบว่า "ฉันคือฤดูร้อน"</p>
         </div>
 
@@ -123,6 +131,8 @@
         <img src="autumn.png" alt="ฤดูใบไม้ร่วง" class="season-img">
         <div class="poem-box">
             <p><strong>ภาษาจีน:</strong> 谷穗弯弯，他鞠着躬说：“我是秋天。”</p>
+            <p><strong>พินอิน:</strong> Gǔsuì wān wān, tā jū zhe gōng shuō: "Wǒ shì qiūtiān."</p>
+            <p><strong>คำอ่าน:</strong> กู่ สุ่ย วาน วาน, ทา จวี เจอ กง ชัว: "อั่ว ซื่อ ชิว เทียน"</p>
             <p><strong>ความหมาย:</strong> รวงข้าวโค้ง ๆ โค้งคำนับแล้วพูดว่า "ฉันคือฤดูใบไม้ร่วง"</p>
         </div>
 
@@ -130,33 +140,41 @@
         <img src="winter.png" alt="ฤดูหนาว" class="season-img">
         <div class="poem-box">
             <p><strong>ภาษาจีน:</strong> 雪人大肚子一挺，他顽皮地说：“我就是冬天。”</p>
+            <p><strong>พินอิน:</strong> Xuěrén dà dùzi yī tǐng, tā wánpí de shuō: "Wǒ jiùshì dōngtiān."</p>
+            <p><strong>คำอ่าน:</strong> เสวี่ย เหริน ต้า ตู้ จื่อ อี ถิ่ง, ทา หวัน ผี เตอ ชัว: "อั่ว จิ้ว ซื่อ ตง เทียน"</p>
             <p><strong>ความหมาย:</strong> สโนว์แมนยืดพุงใหญ่ ๆ แล้วพูดอย่างซุกซนว่า "ฉันนี่แหละคือฤดูหนาว"</p>
         </div>
 
         <h2>📚 คำศัพท์น่ารู้ (学生词)</h2>
         <div class="vocab-grid">
-            <div class="vocab-item"><div class="vocab-cn">春天</div><div class="vocab-th">ฤดูใบไม้ผลิ</div></div>
-            <div class="vocab-item"><div class="vocab-cn">秋天</div><div class="vocab-th">ฤดูใบไม้ร่วง</div></div>
-            <div class="vocab-item"><div class="vocab-cn">雪人</div><div class="vocab-th">สโนว์แมน</div></div>
-            <div class="vocab-item"><div class="vocab-cn">肚子</div><div class="vocab-th">ท้อง/พุง</div></div>
-            <div class="vocab-item"><div class="vocab-cn">顽皮</div><div class="vocab-th">ซุกซน</div></div>
-            <div class="vocab-item"><div class="vocab-cn">就是</div><div class="vocab-th">ก็คือ</div></div>
-            <div class="vocab-item"><div class="vocab-cn">友好</div><div class="vocab-th">เป็นมิตร</div></div>
-            <div class="vocab-item"><div class="vocab-cn">外面</div><div class="vocab-th">ข้างนอก</div></div>
-            <div class="vocab-item"><div class="vocab-cn">下雪</div><div class="vocab-th">หิมะตก</div></div>
-            <div class="vocab-item"><div class="vocab-cn">咱们</div><div class="vocab-th">พวกเรา</div></div>
-            <div class="vocab-item"><div class="vocab-cn">教室</div><div class="vocab-th">ห้องเรียน</div></div>
+            <div class="vocab-item"><div class="vocab-cn">春天</div><div class="vocab-py">chūntiān</div><div class="vocab-th">ฤดูใบไม้ผลิ</div></div>
+            <div class="vocab-item"><div class="vocab-cn">秋天</div><div class="vocab-py">qiūtiān</div><div class="vocab-th">ฤดูใบไม้ร่วง</div></div>
+            <div class="vocab-item"><div class="vocab-cn">雪人</div><div class="vocab-py">xuěrén</div><div class="vocab-th">สโนว์แมน</div></div>
+            <div class="vocab-item"><div class="vocab-cn">肚子</div><div class="vocab-py">dùzi</div><div class="vocab-th">ท้อง/พุง</div></div>
+            <div class="vocab-item"><div class="vocab-cn">顽皮</div><div class="vocab-py">wánpí</div><div class="vocab-th">ซุกซน</div></div>
+            <div class="vocab-item"><div class="vocab-cn">就是</div><div class="vocab-py">jiùshì</div><div class="vocab-th">ก็คือ</div></div>
+            <div class="vocab-item"><div class="vocab-cn">友好</div><div class="vocab-py">yǒuhǎo</div><div class="vocab-th">เป็นมิตร</div></div>
+            <div class="vocab-item"><div class="vocab-cn">外面</div><div class="vocab-py">wàimiàn</div><div class="vocab-th">ข้างนอก</div></div>
+            <div class="vocab-item"><div class="vocab-cn">下雪</div><div class="vocab-py">xiàxuě</div><div class="vocab-th">หิมะตก</div></div>
+            <div class="vocab-item"><div class="vocab-cn">咱们</div><div class="vocab-py">zánmen</div><div class="vocab-th">พวกเรา</div></div>
+            <div class="vocab-item"><div class="vocab-cn">教室</div><div class="vocab-py">jiàoshì</div><div class="vocab-th">ห้องเรียน</div></div>
         </div>
 
         <h2>🗣️ ประโยคสำคัญ (学句子)</h2>
         <div class="sentence-box">
-            <p><strong>🇨🇳 老师和同学们对我很好。</strong><br>🇹🇭 คุณครูและเพื่อนนักเรียนดีต่อฉันมาก</p>
+            <p><strong>🇨🇳 老师和同学们对我很好。</strong></p>
+            <p class="py-text">Lǎo shī hé tóng xué men duì wǒ hěn yǒu hǎo.</p>
+            <p>🇹🇭 คุณครูและเพื่อนนักเรียนดีต่อฉันมาก</p>
         </div>
         <div class="sentence-box">
-            <p><strong>🇨🇳 外面下着雪呢。</strong><br>🇹🇭 ข้างนอกหิมะกำลังตกอยู่ล่ะ</p>
+            <p><strong>🇨🇳 外面下着雪呢。</strong></p>
+            <p class="py-text">Wài miàn xià zhe xuě ne.</p>
+            <p>🇹🇭 ข้างนอกหิมะกำลังตกอยู่ล่ะ</p>
         </div>
         <div class="sentence-box">
-            <p><strong>🇨🇳 你看，这就是咱们的教室。</strong><br>🇹🇭 เธอดูสิ นี่ก็คือห้องเรียนของพวกเรา</p>
+            <p><strong>🇨🇳 你看，这就是咱们的教室。</strong></p>
+            <p class="py-text">Nǐ kàn, zhè jiù shì zán men de jiào shì.</p>
+            <p>🇹🇭 เธอดูสิ นี่ก็คือห้องเรียนของพวกเรา</p>
         </div>
 
         <hr style="border: 1px dashed #4ecdc4; margin: 30px 0;">
